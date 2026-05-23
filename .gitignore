@@ -1,0 +1,39 @@
+# Environment secrets
+backend_api/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.conda/
+
+# Node / Expo
+node_modules/
+.expo/
+mobile_app/node_modules/
+mobile_app/.expo/
+
+# ML model files (large files)
+models/*.keras
+models/*.zip
+models/*.h5
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
